@@ -290,3 +290,7 @@ Dependabot opens weekly PRs for the Python dependencies, the Docker base image
 and the GitHub Actions used in CI. The `dependabot-automerge` workflow approves
 patch and minor bumps and enables auto-merge, so they merge once the required
 checks pass; major bumps are left for manual review.
+
+## License
+
+[MIT](LICENSE)
